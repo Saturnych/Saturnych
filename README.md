@@ -4,7 +4,7 @@ I'm **Denis Glebko** ([@Saturnych](https://github.com/Saturnych)) — **TS Fulls
 
 Senior JavaScript/TypeScript engineer with 20+ years building web systems. Deep backend focus (Node.js, microservices), product delivery across Telegram bots, SvelteKit/Astro frontends, blockchain/NFT APIs, and Cloudflare edge. Led teams of 3–20+, owned architecture, CI/CD, and customer-facing delivery in English.
 
-- 🔭 I’m currently working on TypeScript fullstack & platform work (Node.js, Astro/Ымудну, AWS / Cloudflare) and shipping my CV at [saturnych.cv](https://saturnych.cv)
+- 🔭 I’m currently working on TypeScript fullstack & platform work (Node.js, Astro/Svelte, AWS / Cloudflare) and shipping my CV at [saturnych.cv](https://saturnych.cv)
 - 🌱 I’m currently learning agent harnesses, MCP / Model Context Protocol, and AI-assisted engineering workflows (Cursor, Claude Code, Codex)
 - 👯 I’m looking to collaborate on Node.js / TypeScript backends, fullstack JS products, Telegram bots, and edge / Workers apps
 - 🤔 I’m looking for help with interesting open-source agent tooling and high-leverage developer experience problems
