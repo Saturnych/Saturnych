@@ -2,7 +2,7 @@
 
 I'm **Denis Glebko** ([@Saturnych](https://github.com/Saturnych)) — **TS Fullstack Developer · Tech Lead** based in Poland, open to remote.
 
-Senior JavaScript/TypeScript engineer with 20+ years building web systems. Deep backend focus (Node.js, Moleculer, microservices), product delivery across Telegram bots, SvelteKit/Astro frontends, blockchain/NFT APIs, and Cloudflare edge. Led teams of 3–20+, owned architecture, CI/CD, and customer-facing delivery in English.
+Senior JavaScript/TypeScript engineer with 20+ years building web systems. Deep backend focus (Node.js, microservices), product delivery across Telegram bots, SvelteKit/Astro frontends, blockchain/NFT APIs, and Cloudflare edge. Led teams of 3–20+, owned architecture, CI/CD, and customer-facing delivery in English.
 
 - 🔭 I’m currently working on TypeScript fullstack & platform work (Node.js, Astro/Ымудну, AWS / Cloudflare) and shipping my CV at [saturnych.cv](https://saturnych.cv)
 - 🌱 I’m currently learning agent harnesses, MCP / Model Context Protocol, and AI-assisted engineering workflows (Cursor, Claude Code, Codex)
@@ -14,4 +14,4 @@ Senior JavaScript/TypeScript engineer with 20+ years building web systems. Deep 
 
 ### Stack
 
-`TypeScript` · `Node.js` · `Moleculer` · `PostgreSQL` · `MongoDB` · `Redis` · `DynamoDB` · `Docker` · `AWS` · `Cloudflare Workers` · `Astro` · `Vue` · `React` · `SvelteKit` · `Telegram Bot API` · `MCP`
+`TypeScript` · `Node.js` · `PostgreSQL` · `MongoDB` · `Redis` · `DynamoDB` · `Docker` · `AWS` · `Cloudflare Workers` · `Astro` · `Vue` · `React` · `SvelteKit` · `Telegram Bot API` · `MCP`
