@@ -9,8 +9,6 @@ Senior JavaScript/TypeScript engineer with 20+ years building web systems. Deep 
 - 👯 I’m looking to collaborate on Node.js / TypeScript backends, fullstack JS products, Telegram bots, and edge / Workers apps
 - 🤔 I’m looking for help with interesting open-source agent tooling and high-leverage developer experience problems
 - 📫 How to reach me: [m@saturnych.cv](mailto:m@saturnych.cv) · [CV](https://saturnych.cv) · [LinkedIn](https://www.linkedin.com/in/saturn/) · [GitHub](https://github.com/Saturnych)
-- 😄 Pronouns: he/him
-- ⚡ Fun fact: I spent ~16 years at Web-EXPRESS shipping 100+ web systems end-to-end — from discovery and estimates to production
 
 ### Stack
 
