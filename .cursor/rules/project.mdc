@@ -1,0 +1,14 @@
+---
+description: Saturnych GitHub profile README conventions for coding agents
+alwaysApply: true
+---
+
+# Saturnych (GitHub profile)
+
+Read and follow root `AGENTS.md`.
+
+- Only `README.md` is shown on github.com/Saturnych.
+- Canonical CV facts: https://saturnych.cv — do not invent employers, dates, or skills.
+- Spell **Fullstack** as one word.
+- Keep `public/llms.txt` in sync when changing bio or links.
+- Leave `index.html` alone unless the user asks to change Pages leftovers.
