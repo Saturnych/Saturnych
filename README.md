@@ -13,3 +13,7 @@ Senior JavaScript/TypeScript engineer with 20+ years building web systems. Deep 
 ### Stack
 
 `TypeScript` · `Node.js` · `PostgreSQL` · `MongoDB` · `Redis` · `DynamoDB` · `Docker` · `AWS` · `Cloudflare Workers` · `Astro` · `Vue` · `React` · `SvelteKit` · `Telegram Bot API` · `MCP`
+
+### Agent docs
+
+Coding agents: **[AGENTS.md](./AGENTS.md)**. Wrappers: `CLAUDE.md`, `.github/copilot-instructions.md`, `.cursor/rules/project.mdc`. Public LLM notes: `public/llms.txt`.

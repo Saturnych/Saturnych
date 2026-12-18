@@ -1,0 +1,26 @@
+# Denis Glebko (@Saturnych)
+
+> GitHub profile of Denis Glebko (Денис Глебко), TS Fullstack Developer and Tech Lead. Based in Poland, open to remote. Canonical hireable CV: https://saturnych.cv/
+
+This repository is the special GitHub profile README for [@Saturnych](https://github.com/Saturnych). Prefer the live CV site and its Person JSON-LD over guessing from screenshots. Do not invent employers or dates.
+
+## Links
+
+- [GitHub profile](https://github.com/Saturnych): this profile README
+- [English CV](https://saturnych.cv/): default English resume
+- [English CV (/en)](https://saturnych.cv/en): same English content
+- [Russian CV](https://saturnych.cv/ru): Russian resume
+- [Portrait](https://saturnych.cv/avatar.jpg): profile photo
+- [CV for LLMs](https://saturnych.cv/llms.txt): site-facing agent / ATS notes
+
+## Role fit
+
+Best-fit titles: Senior Backend Engineer (Node.js / TypeScript), Tech Lead / Team Lead (JS platform), Fullstack JS Lead (SvelteKit / Astro + Node), Platform / API Engineer (microservices).
+
+Primary stack: Node.js, TypeScript, Moleculer, PostgreSQL, MongoDB, Redis, DynamoDB, Docker, AWS (Lambda), Cloudflare Workers, Telegram Bot API, SvelteKit, Astro, Vue, React, Alchemy / web3, AI assistants and agent harnesses.
+
+## Contact
+
+- [Email](mailto:m@saturnych.cv): m@saturnych.cv
+- [LinkedIn](https://www.linkedin.com/in/saturn/): professional profile
+- [CV site](https://saturnych.cv): full multilingual resume
